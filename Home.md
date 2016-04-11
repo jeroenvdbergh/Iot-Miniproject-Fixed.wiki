@@ -1,0 +1,1 @@
+![](https://github.com/jeroenvdbergh/Iot-Miniproject-Fixed/blob/master/Images/PiPortal-1.png)
